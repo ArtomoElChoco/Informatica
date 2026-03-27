@@ -1,0 +1,10 @@
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\bin\Debug\ForzaQuattroVisuale.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\bin\Debug\ForzaQuattroVisuale.exe
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\bin\Debug\ForzaQuattroVisuale.pdb
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\obj\Debug\ForzaQuattroVisuale.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\obj\Debug\ForzaQuattroVisuale.frmMain.resources
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\obj\Debug\ForzaQuattroVisuale.Properties.Resources.resources
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\obj\Debug\ForzaQuattroVisuale.csproj.GenerateResource.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\obj\Debug\ForzaQuattroVisuale.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\obj\Debug\ForzaQuattroVisuale.exe
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\ForzaQuattroVisuale_Solution\ForzaQuattroVisuale\obj\Debug\ForzaQuattroVisuale.pdb

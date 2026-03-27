@@ -44,17 +44,20 @@
             // dgv1
             // 
             this.dgv1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgv1.Location = new System.Drawing.Point(12, 73);
+            this.dgv1.Location = new System.Drawing.Point(16, 90);
+            this.dgv1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.dgv1.Name = "dgv1";
-            this.dgv1.Size = new System.Drawing.Size(303, 378);
+            this.dgv1.RowHeadersWidth = 51;
+            this.dgv1.Size = new System.Drawing.Size(404, 465);
             this.dgv1.TabIndex = 0;
             // 
             // btnGioca
             // 
             this.btnGioca.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnGioca.Location = new System.Drawing.Point(12, 12);
+            this.btnGioca.Location = new System.Drawing.Point(16, 15);
+            this.btnGioca.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnGioca.Name = "btnGioca";
-            this.btnGioca.Size = new System.Drawing.Size(305, 46);
+            this.btnGioca.Size = new System.Drawing.Size(407, 57);
             this.btnGioca.TabIndex = 1;
             this.btnGioca.Text = "GIOCA";
             this.btnGioca.UseVisualStyleBackColor = true;
@@ -63,9 +66,10 @@
             // btn1
             // 
             this.btn1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn1.Location = new System.Drawing.Point(0, 9);
+            this.btn1.Location = new System.Drawing.Point(0, 11);
+            this.btn1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btn1.Name = "btn1";
-            this.btn1.Size = new System.Drawing.Size(50, 50);
+            this.btn1.Size = new System.Drawing.Size(67, 62);
             this.btn1.TabIndex = 2;
             this.btn1.Tag = "1";
             this.btn1.UseVisualStyleBackColor = true;
@@ -74,9 +78,10 @@
             // btn2
             // 
             this.btn2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn2.Location = new System.Drawing.Point(84, 9);
+            this.btn2.Location = new System.Drawing.Point(112, 11);
+            this.btn2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btn2.Name = "btn2";
-            this.btn2.Size = new System.Drawing.Size(50, 50);
+            this.btn2.Size = new System.Drawing.Size(67, 62);
             this.btn2.TabIndex = 3;
             this.btn2.Tag = "1";
             this.btn2.UseVisualStyleBackColor = true;
@@ -85,9 +90,10 @@
             // btn3
             // 
             this.btn3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn3.Location = new System.Drawing.Point(168, 9);
+            this.btn3.Location = new System.Drawing.Point(224, 11);
+            this.btn3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btn3.Name = "btn3";
-            this.btn3.Size = new System.Drawing.Size(50, 50);
+            this.btn3.Size = new System.Drawing.Size(67, 62);
             this.btn3.TabIndex = 4;
             this.btn3.Tag = "1";
             this.btn3.UseVisualStyleBackColor = true;
@@ -96,9 +102,10 @@
             // btn4
             // 
             this.btn4.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn4.Location = new System.Drawing.Point(252, 9);
+            this.btn4.Location = new System.Drawing.Point(336, 11);
+            this.btn4.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btn4.Name = "btn4";
-            this.btn4.Size = new System.Drawing.Size(50, 50);
+            this.btn4.Size = new System.Drawing.Size(67, 62);
             this.btn4.TabIndex = 5;
             this.btn4.Tag = "1";
             this.btn4.UseVisualStyleBackColor = true;
@@ -107,9 +114,10 @@
             // btnVerifica
             // 
             this.btnVerifica.Font = new System.Drawing.Font("Microsoft Sans Serif", 13F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnVerifica.Location = new System.Drawing.Point(12, 522);
+            this.btnVerifica.Location = new System.Drawing.Point(16, 642);
+            this.btnVerifica.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.btnVerifica.Name = "btnVerifica";
-            this.btnVerifica.Size = new System.Drawing.Size(305, 46);
+            this.btnVerifica.Size = new System.Drawing.Size(407, 57);
             this.btnVerifica.TabIndex = 6;
             this.btnVerifica.Text = "VERIFICA";
             this.btnVerifica.UseVisualStyleBackColor = true;
@@ -121,22 +129,27 @@
             this.groupBox1.Controls.Add(this.btn2);
             this.groupBox1.Controls.Add(this.btn4);
             this.groupBox1.Controls.Add(this.btn3);
-            this.groupBox1.Location = new System.Drawing.Point(12, 451);
+            this.groupBox1.Location = new System.Drawing.Point(16, 555);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(302, 65);
+            this.groupBox1.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.groupBox1.Size = new System.Drawing.Size(403, 80);
             this.groupBox1.TabIndex = 7;
             this.groupBox1.TabStop = false;
             // 
             // frmMain
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(330, 580);
+            this.ClientSize = new System.Drawing.Size(440, 714);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.btnVerifica);
             this.Controls.Add(this.btnGioca);
             this.Controls.Add(this.dgv1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.MaximizeBox = false;
             this.Name = "frmMain";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "MASTERMIND";

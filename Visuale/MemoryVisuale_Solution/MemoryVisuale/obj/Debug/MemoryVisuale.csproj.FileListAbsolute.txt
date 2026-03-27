@@ -9,3 +9,14 @@ D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.csproj.Co
 D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.exe
 D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.pdb
 D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\bin\Debug\MemoryVisuale.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\bin\Debug\MemoryVisuale.exe
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\bin\Debug\MemoryVisuale.pdb
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.frmMain.resources
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.Properties.Resources.resources
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.csproj.GenerateResource.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.exe
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.pdb

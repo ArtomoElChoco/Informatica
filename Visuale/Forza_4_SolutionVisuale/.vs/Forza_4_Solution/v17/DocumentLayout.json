@@ -1,32 +1,32 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\CSHARP\\Forza_4_SolutionVisuale\\",
+  "WorkspaceRootPath": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|D:\\CSHARP\\Forza_4_SolutionVisuale\\forza_4\\cls_forza_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\cls_forza_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|d:\\csharp\\forza_4_solutionvisuale\\forza_4\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\forza_4\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|D:\\CSHARP\\Forza_4_SolutionVisuale\\forza_4\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\forza_4\\cls_utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\cls_utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\forza_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\forza_4\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Forza_4||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|D:\\CSHARP\\Forza_4_SolutionVisuale\\forza_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|c:\\users\\utente\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\app giochi e microbit\\github\\informatica\\visuale\\forza_4_solutionvisuale\\forza_4\\cls_forza_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\cls_forza_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|D:\\CSHARP\\Forza_4_SolutionVisuale\\forza_4\\cls_utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|solutionrelative:forza_4\\cls_utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|d:\\csharp\\forza_4_solutionvisuale\\forza_4\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+      "AbsoluteMoniker": "D:0:0:{74FABC3F-6E2B-4468-8AC8-28EB1D242904}|Forza_4\\Forza_4.csproj|c:\\users\\utente\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\app giochi e microbit\\github\\informatica\\visuale\\forza_4_solutionvisuale\\forza_4\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,28 +36,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "FormMain.cs",
-              "DocumentMoniker": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs",
               "RelativeDocumentMoniker": "Forza_4\\FormMain.cs",
-              "ToolTip": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs",
               "RelativeToolTip": "Forza_4\\FormMain.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAiwFYAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwFYAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-18T07:45:39.585Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Forza_4",
-              "DocumentMoniker": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Forza_4.csproj",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Forza_4.csproj",
               "RelativeDocumentMoniker": "Forza_4\\Forza_4.csproj",
-              "ToolTip": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Forza_4.csproj",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Forza_4.csproj",
               "RelativeToolTip": "Forza_4\\Forza_4.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-03-18T07:37:46.763Z",
@@ -65,11 +65,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "FormMain.cs [Progettazione]",
-              "DocumentMoniker": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs",
               "RelativeDocumentMoniker": "Forza_4\\FormMain.cs",
-              "ToolTip": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs [Progettazione]",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\FormMain.cs [Progettazione]",
               "RelativeToolTip": "Forza_4\\FormMain.cs [Progettazione]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-18T07:34:21.293Z",
@@ -77,37 +77,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Program.cs",
               "RelativeDocumentMoniker": "Forza_4\\Program.cs",
-              "ToolTip": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Program.cs",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Program.cs",
               "RelativeToolTip": "Forza_4\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T07:28:39.441Z"
+              "WhenOpened": "2026-03-18T07:28:39.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cls_Utility.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Utility.cs",
+              "RelativeDocumentMoniker": "Forza_4\\Cls_Utility.cs",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Utility.cs",
+              "RelativeToolTip": "Forza_4\\Cls_Utility.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:28:39.649Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Cls_Utility.cs",
-              "DocumentMoniker": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Utility.cs",
-              "RelativeDocumentMoniker": "Forza_4\\Cls_Utility.cs",
-              "ToolTip": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Utility.cs",
-              "RelativeToolTip": "Forza_4\\Cls_Utility.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T07:28:39.649Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "Cls_Forza_4.cs",
-              "DocumentMoniker": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Forza_4.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Forza_4.cs",
               "RelativeDocumentMoniker": "Forza_4\\Cls_Forza_4.cs",
-              "ToolTip": "D:\\CSHARP\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Forza_4.cs",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\Forza_4_SolutionVisuale\\Forza_4\\Cls_Forza_4.cs",
               "RelativeToolTip": "Forza_4\\Cls_Forza_4.cs",
-              "ViewState": "AgIAAJUAAAAAAAAAAAAUwJgAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwJgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-18T07:28:39.694Z",
               "EditorCaption": ""

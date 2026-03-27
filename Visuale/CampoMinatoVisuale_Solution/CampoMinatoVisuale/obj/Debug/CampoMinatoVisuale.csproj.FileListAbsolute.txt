@@ -10,3 +10,15 @@ D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVi
 D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.pdb
 D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\flower.png
 D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\flower.png
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\CampoMinatoVisuale.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\CampoMinatoVisuale.exe
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\CampoMinatoVisuale.pdb
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.frmMain.resources
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.Properties.Resources.resources
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.csproj.GenerateResource.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.exe
+C:\Users\utente\OneDrive\Рабочий стол\APP GIOCHI E MICROBIT\GitHub\Informatica\Visuale\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.pdb

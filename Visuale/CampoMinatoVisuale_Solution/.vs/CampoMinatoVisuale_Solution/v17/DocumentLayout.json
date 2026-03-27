@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\",
+  "WorkspaceRootPath": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\CampoMinatoVisuale_Solution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|d:\\csharp\\campominatovisuale_solution\\campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|c:\\users\\utente\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\app giochi e microbit\\github\\informatica\\visuale\\campominatovisuale_solution\\campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|solutionrelative:campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|D:\\CSHARP\\CampoMinatoVisuale_Solution\\campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\CampoMinatoVisuale_Solution\\campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|solutionrelative:campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -24,11 +24,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "frmMain.cs",
-              "DocumentMoniker": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
               "RelativeDocumentMoniker": "CampoMinatoVisuale\\frmMain.cs",
-              "ToolTip": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
               "RelativeToolTip": "CampoMinatoVisuale\\frmMain.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAwwE0AAAANAAAAAAAAAA==",
+              "ViewState": "AgIAADkAAAAAAAAAAAAIwE0AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T07:12:03.886Z",
               "EditorCaption": ""
@@ -37,13 +37,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "frmMain.cs [Progettazione]",
-              "DocumentMoniker": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\APP GIOCHI E MICROBIT\\GitHub\\Informatica\\Visuale\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
               "RelativeDocumentMoniker": "CampoMinatoVisuale\\frmMain.cs",
               "ToolTip": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs [Progettazione]",
-              "RelativeToolTip": "CampoMinatoVisuale\\frmMain.cs [Progettazione]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T07:07:20.33Z",
-              "EditorCaption": " [Progettazione]"
+              "WhenOpened": "2026-03-11T07:07:20.33Z"
             }
           ]
         }
