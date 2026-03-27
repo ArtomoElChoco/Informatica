@@ -1,0 +1,7 @@
+D:\CSHARP\Matrice_Solution\Matrice\bin\Debug\Matrice.exe.config
+D:\CSHARP\Matrice_Solution\Matrice\bin\Debug\Matrice.exe
+D:\CSHARP\Matrice_Solution\Matrice\bin\Debug\Matrice.pdb
+D:\CSHARP\Matrice_Solution\Matrice\obj\Debug\Matrice.csproj.AssemblyReference.cache
+D:\CSHARP\Matrice_Solution\Matrice\obj\Debug\Matrice.csproj.CoreCompileInputs.cache
+D:\CSHARP\Matrice_Solution\Matrice\obj\Debug\Matrice.exe
+D:\CSHARP\Matrice_Solution\Matrice\obj\Debug\Matrice.pdb

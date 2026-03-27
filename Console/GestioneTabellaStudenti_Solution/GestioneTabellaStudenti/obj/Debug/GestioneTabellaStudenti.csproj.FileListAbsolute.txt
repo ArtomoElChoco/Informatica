@@ -1,0 +1,7 @@
+D:\CSHARP\GestioneTabellaStudenti_Solution\GestioneTabellaStudenti\bin\Debug\GestioneTabellaStudenti.exe.config
+D:\CSHARP\GestioneTabellaStudenti_Solution\GestioneTabellaStudenti\bin\Debug\GestioneTabellaStudenti.exe
+D:\CSHARP\GestioneTabellaStudenti_Solution\GestioneTabellaStudenti\bin\Debug\GestioneTabellaStudenti.pdb
+D:\CSHARP\GestioneTabellaStudenti_Solution\GestioneTabellaStudenti\obj\Debug\GestioneTabellaStudenti.csproj.AssemblyReference.cache
+D:\CSHARP\GestioneTabellaStudenti_Solution\GestioneTabellaStudenti\obj\Debug\GestioneTabellaStudenti.csproj.CoreCompileInputs.cache
+D:\CSHARP\GestioneTabellaStudenti_Solution\GestioneTabellaStudenti\obj\Debug\GestioneTabellaStudenti.exe
+D:\CSHARP\GestioneTabellaStudenti_Solution\GestioneTabellaStudenti\obj\Debug\GestioneTabellaStudenti.pdb

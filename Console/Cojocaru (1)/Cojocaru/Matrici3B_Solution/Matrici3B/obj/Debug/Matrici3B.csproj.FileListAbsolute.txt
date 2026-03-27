@@ -1,0 +1,35 @@
+C:\Users\oscar.cambieri\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe.config
+C:\Users\oscar.cambieri\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe
+C:\Users\oscar.cambieri\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.pdb
+C:\Users\oscar.cambieri\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe
+C:\Users\oscar.cambieri\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.pdb
+C:\Users\alberto.barbero\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe.config
+C:\Users\alberto.barbero\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe
+C:\Users\alberto.barbero\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.pdb
+C:\Users\alberto.barbero\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe
+C:\Users\alberto.barbero\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.pdb
+C:\Users\alberto.barbero\Desktop\Matrici_Solution\Matrici3B\bin\Debug\Matrici3B.exe.config
+C:\Users\alberto.barbero\Desktop\Matrici_Solution\Matrici3B\bin\Debug\Matrici3B.exe
+C:\Users\alberto.barbero\Desktop\Matrici_Solution\Matrici3B\bin\Debug\Matrici3B.pdb
+C:\Users\alberto.barbero\Desktop\Matrici_Solution\Matrici3B\obj\Debug\Matrici3B.csprojAssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Matrici_Solution\Matrici3B\obj\Debug\Matrici3B.exe
+C:\Users\alberto.barbero\Desktop\Matrici_Solution\Matrici3B\obj\Debug\Matrici3B.pdb
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe.config
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.pdb
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.AssemblyReference.cache
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe.config
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.CoreCompileInputs.cache
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe
+C:\Users\a.cojocaru.3950\Desktop\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.pdb
+D:\CSHARP\Cojocaru (1)\Cojocaru\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe.config
+D:\CSHARP\Cojocaru (1)\Cojocaru\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe
+D:\CSHARP\Cojocaru (1)\Cojocaru\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.pdb
+D:\CSHARP\Cojocaru (1)\Cojocaru\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.AssemblyReference.cache
+D:\CSHARP\Cojocaru (1)\Cojocaru\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.CoreCompileInputs.cache
+D:\CSHARP\Cojocaru (1)\Cojocaru\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe
+D:\CSHARP\Cojocaru (1)\Cojocaru\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.pdb

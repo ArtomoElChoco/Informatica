@@ -1,0 +1,14 @@
+C:\Users\alberto.barbero\Desktop\n5_6_pag115_solution\n5_6_pag115\bin\Debug\n5_6_pag115.exe.config
+C:\Users\alberto.barbero\Desktop\n5_6_pag115_solution\n5_6_pag115\bin\Debug\n5_6_pag115.exe
+C:\Users\alberto.barbero\Desktop\n5_6_pag115_solution\n5_6_pag115\bin\Debug\n5_6_pag115.pdb
+C:\Users\alberto.barbero\Desktop\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.exe
+C:\Users\alberto.barbero\Desktop\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.pdb
+D:\CSHARP\n5_6_pag115_solution\n5_6_pag115\bin\Debug\n5_6_pag115.exe.config
+D:\CSHARP\n5_6_pag115_solution\n5_6_pag115\bin\Debug\n5_6_pag115.exe
+D:\CSHARP\n5_6_pag115_solution\n5_6_pag115\bin\Debug\n5_6_pag115.pdb
+D:\CSHARP\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.csproj.AssemblyReference.cache
+D:\CSHARP\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.csproj.CoreCompileInputs.cache
+D:\CSHARP\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.exe
+D:\CSHARP\n5_6_pag115_solution\n5_6_pag115\obj\Debug\n5_6_pag115.pdb

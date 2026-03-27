@@ -1,0 +1,8 @@
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\bin\Debug\Ese24-25-26.exe.config
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\bin\Debug\Ese24-25-26.exe
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\bin\Debug\Ese24-25-26.pdb
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\obj\Debug\Ese24-25-26.csproj.AssemblyReference.cache
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\obj\Debug\Ese24-25-26.csproj.CoreCompileInputs.cache
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\obj\Debug\Ese24-25-26.exe
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\obj\Debug\Ese24-25-26.pdb
+D:\CSHARP\Ese24-25-26_Solution\Ese24-25-26\obj\Debug\Ese24-25-26.exe.config

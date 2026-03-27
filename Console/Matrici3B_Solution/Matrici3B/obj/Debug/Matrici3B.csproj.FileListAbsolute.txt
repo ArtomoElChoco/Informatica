@@ -1,0 +1,15 @@
+D:\CSHARP\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe.config
+D:\CSHARP\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe
+D:\CSHARP\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.pdb
+D:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.AssemblyReference.cache
+D:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.CoreCompileInputs.cache
+D:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe
+D:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.pdb
+E:\CSHARP\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe.config
+E:\CSHARP\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.exe
+E:\CSHARP\Matrici3B_Solution\Matrici3B\bin\Debug\Matrici3B.pdb
+E:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.AssemblyReference.cache
+E:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe.config
+E:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.csproj.CoreCompileInputs.cache
+E:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.exe
+E:\CSHARP\Matrici3B_Solution\Matrici3B\obj\Debug\Matrici3B.pdb

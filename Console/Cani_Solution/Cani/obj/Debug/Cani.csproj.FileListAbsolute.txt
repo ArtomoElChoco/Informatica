@@ -1,0 +1,7 @@
+D:\CSHARP\Cani_Solution\Cani\bin\Debug\Cani.exe.config
+D:\CSHARP\Cani_Solution\Cani\bin\Debug\Cani.exe
+D:\CSHARP\Cani_Solution\Cani\bin\Debug\Cani.pdb
+D:\CSHARP\Cani_Solution\Cani\obj\Debug\Cani.csproj.AssemblyReference.cache
+D:\CSHARP\Cani_Solution\Cani\obj\Debug\Cani.csproj.CoreCompileInputs.cache
+D:\CSHARP\Cani_Solution\Cani\obj\Debug\Cani.exe
+D:\CSHARP\Cani_Solution\Cani\obj\Debug\Cani.pdb

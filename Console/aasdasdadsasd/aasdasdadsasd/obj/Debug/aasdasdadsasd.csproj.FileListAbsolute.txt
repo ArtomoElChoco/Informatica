@@ -1,0 +1,7 @@
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\aasdasdadsasd\aasdasdadsasd\bin\Debug\aasdasdadsasd.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\aasdasdadsasd\aasdasdadsasd\bin\Debug\aasdasdadsasd.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\aasdasdadsasd\aasdasdadsasd\bin\Debug\aasdasdadsasd.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\aasdasdadsasd\aasdasdadsasd\obj\Debug\aasdasdadsasd.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\aasdasdadsasd\aasdasdadsasd\obj\Debug\aasdasdadsasd.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\aasdasdadsasd\aasdasdadsasd\obj\Debug\aasdasdadsasd.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\aasdasdadsasd\aasdasdadsasd\obj\Debug\aasdasdadsasd.pdb

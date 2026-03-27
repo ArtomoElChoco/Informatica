@@ -1,0 +1,7 @@
+D:\CSHARP\Vettori_con_Classi_Solution\Vettori_con_Classi\bin\Debug\Vettori_con_Classi.exe.config
+D:\CSHARP\Vettori_con_Classi_Solution\Vettori_con_Classi\bin\Debug\Vettori_con_Classi.exe
+D:\CSHARP\Vettori_con_Classi_Solution\Vettori_con_Classi\bin\Debug\Vettori_con_Classi.pdb
+D:\CSHARP\Vettori_con_Classi_Solution\Vettori_con_Classi\obj\Debug\Vettori_con_Classi.csproj.AssemblyReference.cache
+D:\CSHARP\Vettori_con_Classi_Solution\Vettori_con_Classi\obj\Debug\Vettori_con_Classi.csproj.CoreCompileInputs.cache
+D:\CSHARP\Vettori_con_Classi_Solution\Vettori_con_Classi\obj\Debug\Vettori_con_Classi.exe
+D:\CSHARP\Vettori_con_Classi_Solution\Vettori_con_Classi\obj\Debug\Vettori_con_Classi.pdb

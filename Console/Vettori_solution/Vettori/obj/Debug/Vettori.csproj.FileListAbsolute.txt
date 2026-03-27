@@ -1,0 +1,15 @@
+D:\CSHARP\Vettori_solution\Vettori\bin\Debug\Vettori.exe.config
+D:\CSHARP\Vettori_solution\Vettori\bin\Debug\Vettori.exe
+D:\CSHARP\Vettori_solution\Vettori\bin\Debug\Vettori.pdb
+D:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.csproj.AssemblyReference.cache
+D:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.csproj.CoreCompileInputs.cache
+D:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.exe
+D:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.pdb
+E:\CSHARP\Vettori_solution\Vettori\bin\Debug\Vettori.exe.config
+E:\CSHARP\Vettori_solution\Vettori\bin\Debug\Vettori.exe
+E:\CSHARP\Vettori_solution\Vettori\bin\Debug\Vettori.pdb
+E:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.csproj.AssemblyReference.cache
+E:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.exe.config
+E:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.csproj.CoreCompileInputs.cache
+E:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.exe
+E:\CSHARP\Vettori_solution\Vettori\obj\Debug\Vettori.pdb

@@ -1,0 +1,10 @@
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\bin\Debug\PrimoEsempioVisuale.exe.config
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\bin\Debug\PrimoEsempioVisuale.exe
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\bin\Debug\PrimoEsempioVisuale.pdb
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\obj\Debug\PrimoEsempioVisuale.csproj.AssemblyReference.cache
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\obj\Debug\PrimoEsempioVisuale.Form1.resources
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\obj\Debug\PrimoEsempioVisuale.Properties.Resources.resources
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\obj\Debug\PrimoEsempioVisuale.csproj.GenerateResource.cache
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\obj\Debug\PrimoEsempioVisuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\obj\Debug\PrimoEsempioVisuale.exe
+D:\CSHARP\PrimoEsempioVisuale_Solution\PrimoEsempioVisuale\obj\Debug\PrimoEsempioVisuale.pdb

@@ -1,0 +1,14 @@
+C:\Users\oscar.cambieri\Desktop\EserciziGrafica_Solution\EserciziGrafica\bin\Debug\EserciziGrafica.exe.config
+C:\Users\oscar.cambieri\Desktop\EserciziGrafica_Solution\EserciziGrafica\bin\Debug\EserciziGrafica.exe
+C:\Users\oscar.cambieri\Desktop\EserciziGrafica_Solution\EserciziGrafica\bin\Debug\EserciziGrafica.pdb
+C:\Users\oscar.cambieri\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.exe
+C:\Users\oscar.cambieri\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.pdb
+C:\Users\a.cojocaru.3950\Desktop\EserciziGrafica_Solution\EserciziGrafica\bin\Debug\EserciziGrafica.exe.config
+C:\Users\a.cojocaru.3950\Desktop\EserciziGrafica_Solution\EserciziGrafica\bin\Debug\EserciziGrafica.exe
+C:\Users\a.cojocaru.3950\Desktop\EserciziGrafica_Solution\EserciziGrafica\bin\Debug\EserciziGrafica.pdb
+C:\Users\a.cojocaru.3950\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.csproj.AssemblyReference.cache
+C:\Users\a.cojocaru.3950\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.csproj.CoreCompileInputs.cache
+C:\Users\a.cojocaru.3950\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.exe
+C:\Users\a.cojocaru.3950\Desktop\EserciziGrafica_Solution\EserciziGrafica\obj\Debug\EserciziGrafica.pdb

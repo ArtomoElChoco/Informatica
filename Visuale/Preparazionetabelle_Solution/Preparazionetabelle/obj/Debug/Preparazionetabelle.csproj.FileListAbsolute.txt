@@ -1,0 +1,11 @@
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\bin\Debug\Preparazionetabelle.exe.config
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\bin\Debug\Preparazionetabelle.exe
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\bin\Debug\Preparazionetabelle.pdb
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.csproj.AssemblyReference.cache
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.frmMain.resources
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.Properties.Resources.resources
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.csproj.GenerateResource.cache
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.csproj.CoreCompileInputs.cache
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.exe
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.pdb
+E:\CSHARP\Preparazionetabelle_Solution\Preparazionetabelle\obj\Debug\Preparazionetabelle.exe.config

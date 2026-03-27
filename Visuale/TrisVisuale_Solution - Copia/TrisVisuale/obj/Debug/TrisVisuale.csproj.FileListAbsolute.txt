@@ -1,0 +1,34 @@
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\bin\Debug\TrisVisuale.exe.config
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\bin\Debug\TrisVisuale.exe
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\bin\Debug\TrisVisuale.pdb
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.csproj.AssemblyReference.cache
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.FrmMain.resources
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.Properties.Resources.resources
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.csproj.GenerateResource.cache
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.exe
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.pdb
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\bin\Debug\TrisVisuale.exe.config
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\bin\Debug\TrisVisuale.exe
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\bin\Debug\TrisVisuale.pdb
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.csproj.AssemblyReference.cache
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.FrmMain.resources
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.Properties.Resources.resources
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.csproj.GenerateResource.cache
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.exe
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.pdb
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\bin\Debug\TrisVisuale.exe.config
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\bin\Debug\TrisVisuale.exe
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\bin\Debug\TrisVisuale.pdb
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.csproj.AssemblyReference.cache
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.exe.config
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.FrmMain.resources
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.Properties.Resources.resources
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.csproj.GenerateResource.cache
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.csproj.CoreCompileInputs.cache
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.exe
+E:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.pdb
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\bin\Debug\aa-ER\TrisVisuale.resources.dll
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\TrisVisuale.FrmMain.aa-ER.resources
+D:\CSHARP\TrisVisuale_Solution - Copia\TrisVisuale\obj\Debug\aa-ER\TrisVisuale.resources.dll

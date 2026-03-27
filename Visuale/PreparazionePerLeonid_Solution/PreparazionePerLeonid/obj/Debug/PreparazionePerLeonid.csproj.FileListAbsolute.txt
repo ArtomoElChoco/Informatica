@@ -1,0 +1,11 @@
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\bin\Debug\PreparazionePerLeonid.exe.config
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\bin\Debug\PreparazionePerLeonid.exe
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\bin\Debug\PreparazionePerLeonid.pdb
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.csproj.AssemblyReference.cache
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.frmMain.resources
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.Properties.Resources.resources
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.csproj.GenerateResource.cache
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.csproj.CoreCompileInputs.cache
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.exe
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.pdb
+E:\CSHARP\PreparazionePerLeonid_Solution\PreparazionePerLeonid\obj\Debug\PreparazionePerLeonid.exe.config

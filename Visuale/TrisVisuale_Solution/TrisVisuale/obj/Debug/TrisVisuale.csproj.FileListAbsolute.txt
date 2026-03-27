@@ -1,0 +1,10 @@
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\bin\Debug\TrisVisuale.exe.config
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\bin\Debug\TrisVisuale.exe
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\bin\Debug\TrisVisuale.pdb
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.csproj.AssemblyReference.cache
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.FrmMain.resources
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.Properties.Resources.resources
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.csproj.GenerateResource.cache
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.exe
+D:\CSHARP\TrisVisuale_Solution\TrisVisuale\obj\Debug\TrisVisuale.pdb

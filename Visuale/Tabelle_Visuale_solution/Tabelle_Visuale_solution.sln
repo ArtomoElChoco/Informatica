@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tabelle_Visuale", "Tabelle_Visuale\Tabelle_Visuale.csproj", "{2F205D0F-110B-4E57-91C4-07C9185A3FAA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F205D0F-110B-4E57-91C4-07C9185A3FAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F205D0F-110B-4E57-91C4-07C9185A3FAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F205D0F-110B-4E57-91C4-07C9185A3FAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F205D0F-110B-4E57-91C4-07C9185A3FAA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1EA9894-4DE5-46D9-86E3-1CCC319A2B91}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,8 @@
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\bin\Debug\Prova.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\bin\Debug\Prova.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\bin\Debug\Prova.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\obj\Debug\Prova.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\obj\Debug\Prova.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\obj\Debug\Prova.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\obj\Debug\Prova.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Prova_Solution\Prova\obj\Debug\Prova.exe.config

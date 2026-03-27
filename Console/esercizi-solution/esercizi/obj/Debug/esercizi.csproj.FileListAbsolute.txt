@@ -1,0 +1,8 @@
+D:\CSHARP\esercizi-solution\esercizi\bin\Debug\esercizi.exe.config
+D:\CSHARP\esercizi-solution\esercizi\bin\Debug\esercizi.exe
+D:\CSHARP\esercizi-solution\esercizi\bin\Debug\esercizi.pdb
+D:\CSHARP\esercizi-solution\esercizi\obj\Debug\esercizi.csproj.AssemblyReference.cache
+D:\CSHARP\esercizi-solution\esercizi\obj\Debug\esercizi.csproj.CoreCompileInputs.cache
+D:\CSHARP\esercizi-solution\esercizi\obj\Debug\esercizi.exe
+D:\CSHARP\esercizi-solution\esercizi\obj\Debug\esercizi.pdb
+D:\CSHARP\esercizi-solution\esercizi\obj\Debug\esercizi.exe.config

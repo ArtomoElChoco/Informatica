@@ -1,0 +1,12 @@
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\CampoMinatoVisuale.exe.config
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\CampoMinatoVisuale.exe
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\CampoMinatoVisuale.pdb
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.csproj.AssemblyReference.cache
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.frmMain.resources
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.Properties.Resources.resources
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.csproj.GenerateResource.cache
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.exe
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.pdb
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\bin\Debug\flower.png
+D:\CSHARP\CampoMinatoVisuale_Solution\CampoMinatoVisuale\obj\Debug\CampoMinatoVisuale.exe.config

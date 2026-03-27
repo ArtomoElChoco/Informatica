@@ -1,0 +1,10 @@
+D:\CSHARP\Dnd_Solution\Dnd\bin\Debug\Dnd.exe.config
+D:\CSHARP\Dnd_Solution\Dnd\bin\Debug\Dnd.exe
+D:\CSHARP\Dnd_Solution\Dnd\bin\Debug\Dnd.pdb
+D:\CSHARP\Dnd_Solution\Dnd\obj\Debug\Dnd.csproj.AssemblyReference.cache
+D:\CSHARP\Dnd_Solution\Dnd\obj\Debug\Dnd.Form1.resources
+D:\CSHARP\Dnd_Solution\Dnd\obj\Debug\Dnd.Properties.Resources.resources
+D:\CSHARP\Dnd_Solution\Dnd\obj\Debug\Dnd.csproj.GenerateResource.cache
+D:\CSHARP\Dnd_Solution\Dnd\obj\Debug\Dnd.csproj.CoreCompileInputs.cache
+D:\CSHARP\Dnd_Solution\Dnd\obj\Debug\Dnd.exe
+D:\CSHARP\Dnd_Solution\Dnd\obj\Debug\Dnd.pdb

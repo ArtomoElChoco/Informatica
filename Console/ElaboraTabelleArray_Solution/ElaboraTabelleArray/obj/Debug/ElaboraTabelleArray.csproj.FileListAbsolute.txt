@@ -1,0 +1,7 @@
+D:\CSHARP\ElaboraTabelleArray_Solution\ElaboraTabelleArray\bin\Debug\ElaboraTabelleArray.exe.config
+D:\CSHARP\ElaboraTabelleArray_Solution\ElaboraTabelleArray\bin\Debug\ElaboraTabelleArray.exe
+D:\CSHARP\ElaboraTabelleArray_Solution\ElaboraTabelleArray\bin\Debug\ElaboraTabelleArray.pdb
+D:\CSHARP\ElaboraTabelleArray_Solution\ElaboraTabelleArray\obj\Debug\ElaboraTabelleArray.csproj.AssemblyReference.cache
+D:\CSHARP\ElaboraTabelleArray_Solution\ElaboraTabelleArray\obj\Debug\ElaboraTabelleArray.csproj.CoreCompileInputs.cache
+D:\CSHARP\ElaboraTabelleArray_Solution\ElaboraTabelleArray\obj\Debug\ElaboraTabelleArray.exe
+D:\CSHARP\ElaboraTabelleArray_Solution\ElaboraTabelleArray\obj\Debug\ElaboraTabelleArray.pdb

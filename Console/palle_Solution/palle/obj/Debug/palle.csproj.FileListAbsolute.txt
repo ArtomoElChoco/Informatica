@@ -1,0 +1,8 @@
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\bin\Debug\palle.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\bin\Debug\palle.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\bin\Debug\palle.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\obj\Debug\palle.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\obj\Debug\palle.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\obj\Debug\palle.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\obj\Debug\palle.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\palle_Solution\palle\obj\Debug\palle.exe.config

@@ -1,0 +1,7 @@
+D:\CSHARP\Stringhe_Solution\Stringhe\bin\Debug\Stringhe.exe.config
+D:\CSHARP\Stringhe_Solution\Stringhe\bin\Debug\Stringhe.exe
+D:\CSHARP\Stringhe_Solution\Stringhe\bin\Debug\Stringhe.pdb
+D:\CSHARP\Stringhe_Solution\Stringhe\obj\Debug\Stringhe.csproj.AssemblyReference.cache
+D:\CSHARP\Stringhe_Solution\Stringhe\obj\Debug\Stringhe.csproj.CoreCompileInputs.cache
+D:\CSHARP\Stringhe_Solution\Stringhe\obj\Debug\Stringhe.exe
+D:\CSHARP\Stringhe_Solution\Stringhe\obj\Debug\Stringhe.pdb

@@ -1,0 +1,16 @@
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\bin\Debug\Menu_conversioni.exe.config
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\bin\Debug\Menu_conversioni.exe
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\bin\Debug\Menu_conversioni.pdb
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.csproj.SuggestedBindingRedirects.cache
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.exe
+C:\Users\alberto.barbero\Desktop\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\bin\Debug\Menu_conversioni.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\bin\Debug\Menu_conversioni.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\bin\Debug\Menu_conversioni.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Menu_conversioni_solution\Menu_conversioni_solution\Menu_conversioni\obj\Debug\Menu_conversioni.pdb

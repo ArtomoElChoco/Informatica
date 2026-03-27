@@ -1,0 +1,60 @@
+C:\Users\oscar.cambieri\Desktop\Menu_Solution\Menu\bin\Debug\Menu.exe.config
+C:\Users\oscar.cambieri\Desktop\Menu_Solution\Menu\bin\Debug\Menu.exe
+C:\Users\oscar.cambieri\Desktop\Menu_Solution\Menu\bin\Debug\Menu.pdb
+C:\Users\oscar.cambieri\Desktop\Menu_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\Menu_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\Menu_Solution\Menu\obj\Debug\Menu.exe
+C:\Users\oscar.cambieri\Desktop\Menu_Solution\Menu\obj\Debug\Menu.pdb
+C:\Users\oscar.cambieri\Desktop\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe.config
+C:\Users\oscar.cambieri\Desktop\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe
+C:\Users\oscar.cambieri\Desktop\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.pdb
+C:\Users\oscar.cambieri\Desktop\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe
+C:\Users\oscar.cambieri\Desktop\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.pdb
+C:\Users\a.cojocaru.3950\Desktop\C#\C#\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe.config
+C:\Users\a.cojocaru.3950\Desktop\C#\C#\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe
+C:\Users\a.cojocaru.3950\Desktop\C#\C#\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.pdb
+C:\Users\a.cojocaru.3950\Desktop\C#\C#\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+C:\Users\a.cojocaru.3950\Desktop\C#\C#\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+C:\Users\a.cojocaru.3950\Desktop\C#\C#\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe
+C:\Users\a.cojocaru.3950\Desktop\C#\C#\MenuSottoprogrammi_Solution\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.pdb
+C:\Users\a.cojocaru.3950\Desktop\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe.config
+C:\Users\a.cojocaru.3950\Desktop\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe
+C:\Users\a.cojocaru.3950\Desktop\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.pdb
+C:\Users\a.cojocaru.3950\Desktop\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+C:\Users\a.cojocaru.3950\Desktop\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+C:\Users\a.cojocaru.3950\Desktop\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe
+C:\Users\a.cojocaru.3950\Desktop\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.pdb
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe.config
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.pdb
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.pdb
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe.config
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.exe
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\bin\Debug\Menu.pdb
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe.config
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe
+E:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.pdb
+D:\CSHARP\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\MenuSottoprogrammi_Solution\Menu\obj\Debug\Menu.exe.config

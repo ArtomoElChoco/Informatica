@@ -1,0 +1,8 @@
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\bin\Debug\Trasmissione e passaggo dei parametri.exe.config
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\bin\Debug\Trasmissione e passaggo dei parametri.exe
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\bin\Debug\Trasmissione e passaggo dei parametri.pdb
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\obj\Debug\Trasmissione e passaggo dei parametri.csproj.AssemblyReference.cache
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\obj\Debug\Trasmissione e passaggo dei parametri.csproj.SuggestedBindingRedirects.cache
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\obj\Debug\Trasmissione e passaggo dei parametri.csproj.CoreCompileInputs.cache
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\obj\Debug\Trasmissione e passaggo dei parametri.exe
+D:\CSHARP\Trasmissione e passaggo dei parametri_Solution\Trasmissione e passaggo dei parametri\obj\Debug\Trasmissione e passaggo dei parametri.pdb

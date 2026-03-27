@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|d:\\csharp\\campominatovisuale_solution\\campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|solutionrelative:campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|D:\\CSHARP\\CampoMinatoVisuale_Solution\\campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE9825C9-DE6E-4618-AB18-111F27965DD3}|CampoMinatoVisuale\\CampoMinatoVisuale.csproj|solutionrelative:campominatovisuale\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
+              "RelativeDocumentMoniker": "CampoMinatoVisuale\\frmMain.cs",
+              "ToolTip": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
+              "RelativeToolTip": "CampoMinatoVisuale\\frmMain.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAIwH0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T07:12:03.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMain.cs [Progettazione]",
+              "DocumentMoniker": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs",
+              "RelativeDocumentMoniker": "CampoMinatoVisuale\\frmMain.cs",
+              "ToolTip": "D:\\CSHARP\\CampoMinatoVisuale_Solution\\CampoMinatoVisuale\\frmMain.cs [Progettazione]",
+              "RelativeToolTip": "CampoMinatoVisuale\\frmMain.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T07:07:20.33Z",
+              "EditorCaption": " [Progettazione]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

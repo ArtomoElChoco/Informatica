@@ -1,0 +1,8 @@
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\bin\Debug\Ese29Pag52.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\bin\Debug\Ese29Pag52.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\bin\Debug\Ese29Pag52.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\obj\Debug\Ese29Pag52.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\obj\Debug\Ese29Pag52.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\obj\Debug\Ese29Pag52.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\obj\Debug\Ese29Pag52.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Ese29Pag52_Solution\Ese29Pag52\obj\Debug\Ese29Pag52.exe.config

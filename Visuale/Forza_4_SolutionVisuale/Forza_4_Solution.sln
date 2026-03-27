@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Forza_4", "Forza_4\Forza_4.csproj", "{74FABC3F-6E2B-4468-8AC8-28EB1D242904}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74FABC3F-6E2B-4468-8AC8-28EB1D242904}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74FABC3F-6E2B-4468-8AC8-28EB1D242904}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74FABC3F-6E2B-4468-8AC8-28EB1D242904}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74FABC3F-6E2B-4468-8AC8-28EB1D242904}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D8D0B825-61D7-4887-9907-845FF9AD72E6}
+	EndGlobalSection
+EndGlobal

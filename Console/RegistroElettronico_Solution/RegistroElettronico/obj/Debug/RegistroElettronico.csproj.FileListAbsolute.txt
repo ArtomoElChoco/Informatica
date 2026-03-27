@@ -1,0 +1,7 @@
+D:\CSHARP\RegistroElettronico_Solution\RegistroElettronico\bin\Debug\RegistroElettronico.exe.config
+D:\CSHARP\RegistroElettronico_Solution\RegistroElettronico\bin\Debug\RegistroElettronico.exe
+D:\CSHARP\RegistroElettronico_Solution\RegistroElettronico\bin\Debug\RegistroElettronico.pdb
+D:\CSHARP\RegistroElettronico_Solution\RegistroElettronico\obj\Debug\RegistroElettronico.csproj.AssemblyReference.cache
+D:\CSHARP\RegistroElettronico_Solution\RegistroElettronico\obj\Debug\RegistroElettronico.csproj.CoreCompileInputs.cache
+D:\CSHARP\RegistroElettronico_Solution\RegistroElettronico\obj\Debug\RegistroElettronico.exe
+D:\CSHARP\RegistroElettronico_Solution\RegistroElettronico\obj\Debug\RegistroElettronico.pdb

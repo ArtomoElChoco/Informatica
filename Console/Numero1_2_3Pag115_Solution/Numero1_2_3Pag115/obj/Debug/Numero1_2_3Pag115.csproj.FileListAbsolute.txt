@@ -1,0 +1,7 @@
+D:\CSHARP\Numero1_2_3Pag115_Solution\Numero1_2_3Pag115\bin\Debug\Numero1_2_3Pag115.exe.config
+D:\CSHARP\Numero1_2_3Pag115_Solution\Numero1_2_3Pag115\bin\Debug\Numero1_2_3Pag115.exe
+D:\CSHARP\Numero1_2_3Pag115_Solution\Numero1_2_3Pag115\bin\Debug\Numero1_2_3Pag115.pdb
+D:\CSHARP\Numero1_2_3Pag115_Solution\Numero1_2_3Pag115\obj\Debug\Numero1_2_3Pag115.csproj.AssemblyReference.cache
+D:\CSHARP\Numero1_2_3Pag115_Solution\Numero1_2_3Pag115\obj\Debug\Numero1_2_3Pag115.csproj.CoreCompileInputs.cache
+D:\CSHARP\Numero1_2_3Pag115_Solution\Numero1_2_3Pag115\obj\Debug\Numero1_2_3Pag115.exe
+D:\CSHARP\Numero1_2_3Pag115_Solution\Numero1_2_3Pag115\obj\Debug\Numero1_2_3Pag115.pdb

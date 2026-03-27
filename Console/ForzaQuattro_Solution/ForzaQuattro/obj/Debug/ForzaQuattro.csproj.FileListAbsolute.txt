@@ -1,0 +1,10 @@
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\bin\Debug\ForzaQuattro.exe.config
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\bin\Debug\ForzaQuattro.exe
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\bin\Debug\ForzaQuattro.pdb
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\obj\Debug\ForzaQuattro.csproj.AssemblyReference.cache
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\obj\Debug\ForzaQuattro.csproj.CoreCompileInputs.cache
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\obj\Debug\ForzaQuattro.exe
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\obj\Debug\ForzaQuattro.pdb
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\obj\Debug\ForzaQuattro.exe.config
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\obj\Debug\ForzaQuattro.frmMain.resources
+D:\CSHARP\ForzaQuattro_Solution\ForzaQuattro\obj\Debug\ForzaQuattro.csproj.GenerateResource.cache

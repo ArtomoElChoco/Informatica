@@ -1,0 +1,7 @@
+D:\CSHARP\ProvaUsoClasseEsistente_Solution\ProvaUsoClasseEsistente\bin\Debug\ProvaUsoClasseEsistente.exe.config
+D:\CSHARP\ProvaUsoClasseEsistente_Solution\ProvaUsoClasseEsistente\bin\Debug\ProvaUsoClasseEsistente.exe
+D:\CSHARP\ProvaUsoClasseEsistente_Solution\ProvaUsoClasseEsistente\bin\Debug\ProvaUsoClasseEsistente.pdb
+D:\CSHARP\ProvaUsoClasseEsistente_Solution\ProvaUsoClasseEsistente\obj\Debug\ProvaUsoClasseEsistente.csproj.AssemblyReference.cache
+D:\CSHARP\ProvaUsoClasseEsistente_Solution\ProvaUsoClasseEsistente\obj\Debug\ProvaUsoClasseEsistente.csproj.CoreCompileInputs.cache
+D:\CSHARP\ProvaUsoClasseEsistente_Solution\ProvaUsoClasseEsistente\obj\Debug\ProvaUsoClasseEsistente.exe
+D:\CSHARP\ProvaUsoClasseEsistente_Solution\ProvaUsoClasseEsistente\obj\Debug\ProvaUsoClasseEsistente.pdb

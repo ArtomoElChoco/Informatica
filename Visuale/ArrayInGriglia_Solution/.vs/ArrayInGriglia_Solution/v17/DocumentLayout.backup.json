@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSHARP\\ArrayInGriglia_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|d:\\csharp\\arrayingriglia_solution\\arrayingriglia\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|solutionrelative:arrayingriglia\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|D:\\CSHARP\\ArrayInGriglia_Solution\\arrayingriglia\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|solutionrelative:arrayingriglia\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|D:\\CSHARP\\ArrayInGriglia_Solution\\arrayingriglia\\clsmatrici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|solutionrelative:arrayingriglia\\clsmatrici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|D:\\CSHARP\\ArrayInGriglia_Solution\\arrayingriglia\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6864C031-A2F6-4B0C-BD77-FEBF52EBE3C0}|ArrayInGriglia\\ArrayInGriglia.csproj|solutionrelative:arrayingriglia\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClsVettori.cs",
+              "DocumentMoniker": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\ClsVettori.cs",
+              "RelativeDocumentMoniker": "ArrayInGriglia\\ClsVettori.cs",
+              "ToolTip": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\ClsVettori.cs",
+              "RelativeToolTip": "ArrayInGriglia\\ClsVettori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:17:41.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClsMatrici.cs",
+              "DocumentMoniker": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\ClsMatrici.cs",
+              "RelativeDocumentMoniker": "ArrayInGriglia\\ClsMatrici.cs",
+              "ToolTip": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\ClsMatrici.cs",
+              "RelativeToolTip": "ArrayInGriglia\\ClsMatrici.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:23:58.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\FrmMain.cs",
+              "RelativeDocumentMoniker": "ArrayInGriglia\\FrmMain.cs",
+              "ToolTip": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\FrmMain.cs",
+              "RelativeToolTip": "ArrayInGriglia\\FrmMain.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAmwFkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:10:11.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMain.cs [Progettazione]",
+              "DocumentMoniker": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\FrmMain.cs",
+              "RelativeDocumentMoniker": "ArrayInGriglia\\FrmMain.cs",
+              "ToolTip": "D:\\CSHARP\\ArrayInGriglia_Solution\\ArrayInGriglia\\FrmMain.cs [Progettazione]",
+              "RelativeToolTip": "ArrayInGriglia\\FrmMain.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:05:19.798Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

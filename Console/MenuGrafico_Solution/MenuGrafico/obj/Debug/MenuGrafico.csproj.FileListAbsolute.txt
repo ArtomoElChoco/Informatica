@@ -1,0 +1,7 @@
+D:\CSHARP\MenuGrafico_Solution\MenuGrafico\bin\Debug\MenuGrafico.exe.config
+D:\CSHARP\MenuGrafico_Solution\MenuGrafico\bin\Debug\MenuGrafico.exe
+D:\CSHARP\MenuGrafico_Solution\MenuGrafico\bin\Debug\MenuGrafico.pdb
+D:\CSHARP\MenuGrafico_Solution\MenuGrafico\obj\Debug\MenuGrafico.csproj.AssemblyReference.cache
+D:\CSHARP\MenuGrafico_Solution\MenuGrafico\obj\Debug\MenuGrafico.csproj.CoreCompileInputs.cache
+D:\CSHARP\MenuGrafico_Solution\MenuGrafico\obj\Debug\MenuGrafico.exe
+D:\CSHARP\MenuGrafico_Solution\MenuGrafico\obj\Debug\MenuGrafico.pdb

@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSHARP\\ForzaQuattro_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|d:\\csharp\\forzaquattro_solution\\forzaquattro\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|solutionrelative:forzaquattro\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|d:\\csharp\\forzaquattro_solution\\forzaquattro\\clsforza4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|solutionrelative:forzaquattro\\clsforza4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|d:\\csharp\\forzaquattro_solution\\forzaquattro\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|solutionrelative:forzaquattro\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|D:\\CSHARP\\ForzaQuattro_Solution\\forzaquattro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|solutionrelative:forzaquattro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|D:\\CSHARP\\ForzaQuattro_Solution\\forzaquattro\\clsutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A55202FB-77D0-449F-B7A0-B5255876841B}|ForzaQuattro\\ForzaQuattro.csproj|solutionrelative:forzaquattro\\clsutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\frmMain.cs",
+              "RelativeDocumentMoniker": "ForzaQuattro\\frmMain.cs",
+              "ToolTip": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\frmMain.cs",
+              "RelativeToolTip": "ForzaQuattro\\frmMain.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAArwFgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:45:35.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMain.cs [Progettazione]",
+              "DocumentMoniker": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\frmMain.cs",
+              "RelativeDocumentMoniker": "ForzaQuattro\\frmMain.cs",
+              "ToolTip": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\frmMain.cs [Progettazione]",
+              "RelativeToolTip": "ForzaQuattro\\frmMain.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:34:27.628Z",
+              "EditorCaption": " [Progettazione]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClsUtils.cs",
+              "DocumentMoniker": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\ClsUtils.cs",
+              "RelativeDocumentMoniker": "ForzaQuattro\\ClsUtils.cs",
+              "ToolTip": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\ClsUtils.cs",
+              "RelativeToolTip": "ForzaQuattro\\ClsUtils.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:42:22.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClsForza4.cs",
+              "DocumentMoniker": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\ClsForza4.cs",
+              "RelativeDocumentMoniker": "ForzaQuattro\\ClsForza4.cs",
+              "ToolTip": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\ClsForza4.cs",
+              "RelativeToolTip": "ForzaQuattro\\ClsForza4.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAADwv4QAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:19:04.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\Program.cs",
+              "RelativeDocumentMoniker": "ForzaQuattro\\Program.cs",
+              "ToolTip": "D:\\CSHARP\\ForzaQuattro_Solution\\ForzaQuattro\\Program.cs",
+              "RelativeToolTip": "ForzaQuattro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:08:01.802Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

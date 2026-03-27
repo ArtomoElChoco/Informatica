@@ -1,0 +1,7 @@
+C:\Users\oscar.cambieri\Desktop\Registro_Solution\Registro\bin\Debug\Registro.exe.config
+C:\Users\oscar.cambieri\Desktop\Registro_Solution\Registro\bin\Debug\Registro.exe
+C:\Users\oscar.cambieri\Desktop\Registro_Solution\Registro\bin\Debug\Registro.pdb
+C:\Users\oscar.cambieri\Desktop\Registro_Solution\Registro\obj\Debug\Registro.csproj.AssemblyReference.cache
+C:\Users\oscar.cambieri\Desktop\Registro_Solution\Registro\obj\Debug\Registro.csproj.CoreCompileInputs.cache
+C:\Users\oscar.cambieri\Desktop\Registro_Solution\Registro\obj\Debug\Registro.exe
+C:\Users\oscar.cambieri\Desktop\Registro_Solution\Registro\obj\Debug\Registro.pdb

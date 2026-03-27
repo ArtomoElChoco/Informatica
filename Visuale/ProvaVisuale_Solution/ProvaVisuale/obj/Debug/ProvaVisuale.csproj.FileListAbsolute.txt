@@ -1,0 +1,10 @@
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\bin\Debug\ProvaVisuale.exe.config
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\bin\Debug\ProvaVisuale.exe
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\bin\Debug\ProvaVisuale.pdb
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\obj\Debug\ProvaVisuale.csproj.AssemblyReference.cache
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\obj\Debug\ProvaVisuale.frmMain.resources
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\obj\Debug\ProvaVisuale.Properties.Resources.resources
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\obj\Debug\ProvaVisuale.csproj.GenerateResource.cache
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\obj\Debug\ProvaVisuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\obj\Debug\ProvaVisuale.exe
+D:\CSHARP\ProvaVisuale_Solution\ProvaVisuale\obj\Debug\ProvaVisuale.pdb

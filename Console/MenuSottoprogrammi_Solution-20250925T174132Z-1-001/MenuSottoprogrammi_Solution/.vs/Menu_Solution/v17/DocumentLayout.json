@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CSHARP\\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\\MenuSottoprogrammi_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{382EFCDE-B8B5-41A7-88C0-55392E82615C}|Menu\\Menu.csproj|d:\\csharp\\menusottoprogrammi_solution-20250925t174132z-1-001\\menusottoprogrammi_solution\\menu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382EFCDE-B8B5-41A7-88C0-55392E82615C}|Menu\\Menu.csproj|solutionrelative:menu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CSHARP\\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\\MenuSottoprogrammi_Solution\\Menu\\Program.cs",
+              "RelativeDocumentMoniker": "Menu\\Program.cs",
+              "ToolTip": "D:\\CSHARP\\MenuSottoprogrammi_Solution-20250925T174132Z-1-001\\MenuSottoprogrammi_Solution\\Menu\\Program.cs",
+              "RelativeToolTip": "Menu\\Program.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAiwKoBAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:28:35.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

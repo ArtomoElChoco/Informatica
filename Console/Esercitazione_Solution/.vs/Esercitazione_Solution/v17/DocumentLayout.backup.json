@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CSHARP\\Esercitazione_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2919027B-EEF7-4C4F-97A2-406E749A493F}|Esercitazione\\Esercitazione.csproj|c:\\users\\utente\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\csharp\\esercitazione_solution\\esercitazione\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2919027B-EEF7-4C4F-97A2-406E749A493F}|Esercitazione\\Esercitazione.csproj|solutionrelative:esercitazione\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\utente\\AppData\\Local\\Temp\\b09468ab-a17c-4a29-9820-a9843e1ed99a_Esercizio4_Cojocaru_Artiom_Solution-20250916T183201Z-1-001.zip.99a\\Esercizio4_Cojocaru_Artiom_Solution\\Esercizio4_Cojocaru_Artiom\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\AppData\\Local\\Temp\\b09468ab-a17c-4a29-9820-a9843e1ed99a_Esercizio4_Cojocaru_Artiom_Solution-20250916T183201Z-1-001.zip.99a\\Esercizio4_Cojocaru_Artiom_Solution\\Esercizio4_Cojocaru_Artiom\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\b09468ab-a17c-4a29-9820-a9843e1ed99a_Esercizio4_Cojocaru_Artiom_Solution-20250916T183201Z-1-001.zip.99a\\Esercizio4_Cojocaru_Artiom_Solution\\Esercizio4_Cojocaru_Artiom\\Program.cs",
+              "ToolTip": "C:\\Users\\utente\\AppData\\Local\\Temp\\b09468ab-a17c-4a29-9820-a9843e1ed99a_Esercizio4_Cojocaru_Artiom_Solution-20250916T183201Z-1-001.zip.99a\\Esercizio4_Cojocaru_Artiom_Solution\\Esercizio4_Cojocaru_Artiom\\Program.cs [Sola lettura]",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\b09468ab-a17c-4a29-9820-a9843e1ed99a_Esercizio4_Cojocaru_Artiom_Solution-20250916T183201Z-1-001.zip.99a\\Esercizio4_Cojocaru_Artiom_Solution\\Esercizio4_Cojocaru_Artiom\\Program.cs [Sola lettura]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T18:32:34.834Z",
+              "EditorCaption": " [Sola lettura]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CSHARP\\Esercitazione_Solution\\Esercitazione\\Program.cs",
+              "RelativeDocumentMoniker": "Esercitazione\\Program.cs",
+              "ToolTip": "C:\\Users\\utente\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\CSHARP\\Esercitazione_Solution\\Esercitazione\\Program.cs",
+              "RelativeToolTip": "Esercitazione\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T18:21:56.577Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

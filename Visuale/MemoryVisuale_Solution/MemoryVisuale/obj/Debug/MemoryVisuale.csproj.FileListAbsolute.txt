@@ -1,0 +1,11 @@
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\bin\Debug\MemoryVisuale.exe.config
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\bin\Debug\MemoryVisuale.exe
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\bin\Debug\MemoryVisuale.pdb
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.csproj.AssemblyReference.cache
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.frmMain.resources
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.Properties.Resources.resources
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.csproj.GenerateResource.cache
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.exe
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.pdb
+D:\CSHARP\MemoryVisuale_Solution\MemoryVisuale\obj\Debug\MemoryVisuale.exe.config

@@ -1,0 +1,7 @@
+C:\Users\alberto.barbero\Desktop\Fusioni_3B_solution\Fusioni_3B\bin\Debug\Fusioni_3B.exe.config
+C:\Users\alberto.barbero\Desktop\Fusioni_3B_solution\Fusioni_3B\bin\Debug\Fusioni_3B.exe
+C:\Users\alberto.barbero\Desktop\Fusioni_3B_solution\Fusioni_3B\bin\Debug\Fusioni_3B.pdb
+C:\Users\alberto.barbero\Desktop\Fusioni_3B_solution\Fusioni_3B\obj\Debug\Fusioni_3B.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Fusioni_3B_solution\Fusioni_3B\obj\Debug\Fusioni_3B.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Fusioni_3B_solution\Fusioni_3B\obj\Debug\Fusioni_3B.exe
+C:\Users\alberto.barbero\Desktop\Fusioni_3B_solution\Fusioni_3B\obj\Debug\Fusioni_3B.pdb

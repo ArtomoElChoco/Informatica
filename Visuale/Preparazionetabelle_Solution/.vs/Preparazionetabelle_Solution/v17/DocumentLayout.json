@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CSHARP\\Preparazionetabelle_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93885C82-DCFE-4047-B27A-1D9FE6031FEB}|Preparazionetabelle\\Preparazionetabelle.csproj|e:\\csharp\\preparazionetabelle_solution\\preparazionetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93885C82-DCFE-4047-B27A-1D9FE6031FEB}|Preparazionetabelle\\Preparazionetabelle.csproj|solutionrelative:preparazionetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93885C82-DCFE-4047-B27A-1D9FE6031FEB}|Preparazionetabelle\\Preparazionetabelle.csproj|e:\\csharp\\preparazionetabelle_solution\\preparazionetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93885C82-DCFE-4047-B27A-1D9FE6031FEB}|Preparazionetabelle\\Preparazionetabelle.csproj|solutionrelative:preparazionetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "E:\\CSHARP\\Preparazionetabelle_Solution\\Preparazionetabelle\\frmMain.cs",
+              "RelativeDocumentMoniker": "Preparazionetabelle\\frmMain.cs",
+              "ToolTip": "E:\\CSHARP\\Preparazionetabelle_Solution\\Preparazionetabelle\\frmMain.cs",
+              "RelativeToolTip": "Preparazionetabelle\\frmMain.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAqwGAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T21:18:36.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMain.cs [Progettazione]",
+              "DocumentMoniker": "E:\\CSHARP\\Preparazionetabelle_Solution\\Preparazionetabelle\\frmMain.cs",
+              "RelativeDocumentMoniker": "Preparazionetabelle\\frmMain.cs",
+              "ToolTip": "E:\\CSHARP\\Preparazionetabelle_Solution\\Preparazionetabelle\\frmMain.cs [Progettazione]",
+              "RelativeToolTip": "Preparazionetabelle\\frmMain.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T21:17:45.252Z",
+              "EditorCaption": " [Progettazione]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

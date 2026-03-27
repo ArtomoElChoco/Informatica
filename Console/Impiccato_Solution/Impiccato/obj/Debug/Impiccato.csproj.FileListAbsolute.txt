@@ -1,0 +1,7 @@
+D:\CSHARP\Impiccato_Solution\Impiccato\bin\Debug\Impiccato.exe.config
+D:\CSHARP\Impiccato_Solution\Impiccato\bin\Debug\Impiccato.exe
+D:\CSHARP\Impiccato_Solution\Impiccato\bin\Debug\Impiccato.pdb
+D:\CSHARP\Impiccato_Solution\Impiccato\obj\Debug\Impiccato.csproj.AssemblyReference.cache
+D:\CSHARP\Impiccato_Solution\Impiccato\obj\Debug\Impiccato.csproj.CoreCompileInputs.cache
+D:\CSHARP\Impiccato_Solution\Impiccato\obj\Debug\Impiccato.exe
+D:\CSHARP\Impiccato_Solution\Impiccato\obj\Debug\Impiccato.pdb

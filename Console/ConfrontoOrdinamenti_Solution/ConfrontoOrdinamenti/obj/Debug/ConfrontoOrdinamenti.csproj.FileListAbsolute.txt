@@ -1,0 +1,7 @@
+D:\CSHARP\ConfrontoOrdinamenti_Solution\ConfrontoOrdinamenti\bin\Debug\ConfrontoOrdinamenti.exe.config
+D:\CSHARP\ConfrontoOrdinamenti_Solution\ConfrontoOrdinamenti\bin\Debug\ConfrontoOrdinamenti.exe
+D:\CSHARP\ConfrontoOrdinamenti_Solution\ConfrontoOrdinamenti\bin\Debug\ConfrontoOrdinamenti.pdb
+D:\CSHARP\ConfrontoOrdinamenti_Solution\ConfrontoOrdinamenti\obj\Debug\ConfrontoOrdinamenti.csproj.AssemblyReference.cache
+D:\CSHARP\ConfrontoOrdinamenti_Solution\ConfrontoOrdinamenti\obj\Debug\ConfrontoOrdinamenti.csproj.CoreCompileInputs.cache
+D:\CSHARP\ConfrontoOrdinamenti_Solution\ConfrontoOrdinamenti\obj\Debug\ConfrontoOrdinamenti.exe
+D:\CSHARP\ConfrontoOrdinamenti_Solution\ConfrontoOrdinamenti\obj\Debug\ConfrontoOrdinamenti.pdb

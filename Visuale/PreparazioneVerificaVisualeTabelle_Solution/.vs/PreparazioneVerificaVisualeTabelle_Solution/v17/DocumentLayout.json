@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CSHARP\\PreparazioneVerificaVisualeTabelle_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B75B8228-5CA6-4534-ACEE-F33F8BC2853A}|PreparazioneVerificaVisualeTabelle\\PreparazioneVerificaVisualeTabelle.csproj|e:\\csharp\\preparazioneverificavisualetabelle_solution\\preparazioneverificavisualetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75B8228-5CA6-4534-ACEE-F33F8BC2853A}|PreparazioneVerificaVisualeTabelle\\PreparazioneVerificaVisualeTabelle.csproj|solutionrelative:preparazioneverificavisualetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75B8228-5CA6-4534-ACEE-F33F8BC2853A}|PreparazioneVerificaVisualeTabelle\\PreparazioneVerificaVisualeTabelle.csproj|e:\\csharp\\preparazioneverificavisualetabelle_solution\\preparazioneverificavisualetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B75B8228-5CA6-4534-ACEE-F33F8BC2853A}|PreparazioneVerificaVisualeTabelle\\PreparazioneVerificaVisualeTabelle.csproj|solutionrelative:preparazioneverificavisualetabelle\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "E:\\CSHARP\\PreparazioneVerificaVisualeTabelle_Solution\\PreparazioneVerificaVisualeTabelle\\frmMain.cs",
+              "RelativeDocumentMoniker": "PreparazioneVerificaVisualeTabelle\\frmMain.cs",
+              "ToolTip": "E:\\CSHARP\\PreparazioneVerificaVisualeTabelle_Solution\\PreparazioneVerificaVisualeTabelle\\frmMain.cs",
+              "RelativeToolTip": "PreparazioneVerificaVisualeTabelle\\frmMain.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAswNQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T17:26:48.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMain.cs [Progettazione]",
+              "DocumentMoniker": "E:\\CSHARP\\PreparazioneVerificaVisualeTabelle_Solution\\PreparazioneVerificaVisualeTabelle\\frmMain.cs",
+              "RelativeDocumentMoniker": "PreparazioneVerificaVisualeTabelle\\frmMain.cs",
+              "ToolTip": "E:\\CSHARP\\PreparazioneVerificaVisualeTabelle_Solution\\PreparazioneVerificaVisualeTabelle\\frmMain.cs [Progettazione]",
+              "RelativeToolTip": "PreparazioneVerificaVisualeTabelle\\frmMain.cs [Progettazione]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T17:25:50.291Z",
+              "EditorCaption": " [Progettazione]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

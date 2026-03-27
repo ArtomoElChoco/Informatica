@@ -1,0 +1,7 @@
+D:\CSHARP\CampoMinato_Solution\CampoMinato\bin\Debug\CampoMinato.exe.config
+D:\CSHARP\CampoMinato_Solution\CampoMinato\bin\Debug\CampoMinato.exe
+D:\CSHARP\CampoMinato_Solution\CampoMinato\bin\Debug\CampoMinato.pdb
+D:\CSHARP\CampoMinato_Solution\CampoMinato\obj\Debug\CampoMinato.csproj.AssemblyReference.cache
+D:\CSHARP\CampoMinato_Solution\CampoMinato\obj\Debug\CampoMinato.csproj.CoreCompileInputs.cache
+D:\CSHARP\CampoMinato_Solution\CampoMinato\obj\Debug\CampoMinato.exe
+D:\CSHARP\CampoMinato_Solution\CampoMinato\obj\Debug\CampoMinato.pdb

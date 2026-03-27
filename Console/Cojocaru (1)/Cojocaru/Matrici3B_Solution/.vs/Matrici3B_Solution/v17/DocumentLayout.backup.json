@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\matrici3b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|solutionrelative:matrici3b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|c:\\users\\a.cojocaru.3950\\desktop\\matrici3b_solution\\matrici3b\\clsmatrici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|solutionrelative:matrici3b\\clsmatrici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\matrici3b\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|solutionrelative:matrici3b\\clsvettori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\matrici3b\\clsutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA349DB6-1331-48B2-B3C7-637FD55AE96E}|Matrici3B\\Matrici3B.csproj|solutionrelative:matrici3b\\clsutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClsVettori.cs",
+              "DocumentMoniker": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\ClsVettori.cs",
+              "RelativeDocumentMoniker": "Matrici3B\\ClsVettori.cs",
+              "ToolTip": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\ClsVettori.cs",
+              "RelativeToolTip": "Matrici3B\\ClsVettori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:01:49.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClsUtils.cs",
+              "DocumentMoniker": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\ClsUtils.cs",
+              "RelativeDocumentMoniker": "Matrici3B\\ClsUtils.cs",
+              "ToolTip": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\ClsUtils.cs",
+              "RelativeToolTip": "Matrici3B\\ClsUtils.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABRAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:01:11.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClsMatrici.cs",
+              "DocumentMoniker": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\ClsMatrici.cs",
+              "RelativeDocumentMoniker": "Matrici3B\\ClsMatrici.cs",
+              "ToolTip": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\ClsMatrici.cs",
+              "RelativeToolTip": "Matrici3B\\ClsMatrici.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwEoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:01:12.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\Program.cs",
+              "RelativeDocumentMoniker": "Matrici3B\\Program.cs",
+              "ToolTip": "C:\\Users\\a.cojocaru.3950\\Desktop\\Matrici3B_Solution\\Matrici3B\\Program.cs",
+              "RelativeToolTip": "Matrici3B\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBcAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T07:01:12.364Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

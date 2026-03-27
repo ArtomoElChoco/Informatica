@@ -1,0 +1,72 @@
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.frmMain.resources
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.Properties.Resources.resources
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.GenerateResource.cache
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe.config
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.pdb
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.pdb
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe.config
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.pdb
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csprojAssemblyReference.cache
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.frmMain.resources
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.Properties.Resources.resources
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.GenerateResource.cache
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe
+C:\Users\Alberto\Downloads\Tabelle_Visuale_solution\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.pdb
+C:\Users\alberto.barbero\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe.config
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe.config
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.pdb
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csprojAssemblyReference.cache
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.frmMain.resources
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.Properties.Resources.resources
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.GenerateResource.cache
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe
+\\nas01\AreaScambio\_INF\3-TERZE\3B INF 2025-2026\INFO\Visuale\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.pdb
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe.config
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.pdb
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.AssemblyReference.cache
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.frmMain.resources
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.Properties.Resources.resources
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.GenerateResource.cache
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.CoreCompileInputs.cache
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe
+C:\Users\s.manova.4055\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.pdb
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe.config
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.pdb
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.AssemblyReference.cache
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe.config
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.frmMain.resources
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.Properties.Resources.resources
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.GenerateResource.cache
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.CoreCompileInputs.cache
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe
+C:\Users\a.cojocaru.3950\Desktop\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.pdb
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe.config
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.pdb
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.AssemblyReference.cache
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe.config
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.frmMain.resources
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.Properties.Resources.resources
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.GenerateResource.cache
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.CoreCompileInputs.cache
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe
+D:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.pdb
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe.config
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.exe
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\bin\Debug\Tabelle_Visuale.pdb
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.AssemblyReference.cache
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe.config
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.frmMain.resources
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.Properties.Resources.resources
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.GenerateResource.cache
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.csproj.CoreCompileInputs.cache
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.exe
+E:\CSHARP\Tabelle_Visuale_solution\Tabelle_Visuale\obj\Debug\Tabelle_Visuale.pdb

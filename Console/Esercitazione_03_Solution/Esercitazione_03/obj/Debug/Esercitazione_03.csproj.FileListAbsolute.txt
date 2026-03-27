@@ -1,0 +1,8 @@
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\bin\Debug\Esercitazione_03.exe.config
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\bin\Debug\Esercitazione_03.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\bin\Debug\Esercitazione_03.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\obj\Debug\Esercitazione_03.csproj.AssemblyReference.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\obj\Debug\Esercitazione_03.csproj.CoreCompileInputs.cache
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\obj\Debug\Esercitazione_03.exe
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\obj\Debug\Esercitazione_03.pdb
+C:\Users\utente\OneDrive\Рабочий стол\CSHARP\Esercitazione_03_Solution\Esercitazione_03\obj\Debug\Esercitazione_03.exe.config

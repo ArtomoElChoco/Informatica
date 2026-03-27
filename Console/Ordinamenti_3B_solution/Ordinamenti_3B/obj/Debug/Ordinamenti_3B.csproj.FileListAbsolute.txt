@@ -1,0 +1,7 @@
+C:\Users\alberto.barbero\Desktop\Ordinamenti_3B_solution\Ordinamenti_3B\bin\Debug\Ordinamenti_3B.exe.config
+C:\Users\alberto.barbero\Desktop\Ordinamenti_3B_solution\Ordinamenti_3B\bin\Debug\Ordinamenti_3B.exe
+C:\Users\alberto.barbero\Desktop\Ordinamenti_3B_solution\Ordinamenti_3B\bin\Debug\Ordinamenti_3B.pdb
+C:\Users\alberto.barbero\Desktop\Ordinamenti_3B_solution\Ordinamenti_3B\obj\Debug\Ordinamenti_3B.csproj.AssemblyReference.cache
+C:\Users\alberto.barbero\Desktop\Ordinamenti_3B_solution\Ordinamenti_3B\obj\Debug\Ordinamenti_3B.csproj.CoreCompileInputs.cache
+C:\Users\alberto.barbero\Desktop\Ordinamenti_3B_solution\Ordinamenti_3B\obj\Debug\Ordinamenti_3B.exe
+C:\Users\alberto.barbero\Desktop\Ordinamenti_3B_solution\Ordinamenti_3B\obj\Debug\Ordinamenti_3B.pdb
